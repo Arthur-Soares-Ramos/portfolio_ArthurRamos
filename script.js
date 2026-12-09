@@ -1,16 +1,3 @@
-/*
-  PERSONALIZE SEUS PROJETOS AQUI:
-  - title: nome do projeto
-  - category: tipo de site/cliente
-  - description: o que você desenvolveu
-  - image: caminho da imagem/print do projeto (ex.: "imagens/projeto-1.jpg")
-  - link: endereço do site publicado
-  - tags: tecnologias utilizadas
-
-  Para mostrar menos projetos, remova os itens que não for usar.
-  O portfólio aceita até 5 projetos.
-*/
-
 const projects = [
   {
     title: "Landing Page — LR Studio Car",
@@ -29,17 +16,26 @@ const projects = [
     tags: ["HTML", "CSS", "JavaScript", "Python", "SQL"]
   },
   {
-    title: "Site — GV Imports",
-    category: "Site",
-    description: "Apresentação de uma empresa ou negócio, com informações, sendo possível o pedido imediato por meio do WhatsApp.",
-    image: "imagens/GVimports.jpg",
-    link: "http://gvimports.netlify.app/",
+    title: "Meu Portfólio",
+    category: "Portfólio",
+    description: "Com os conhecimentos adquiridos, criei este portfólio para exibir meus projetos",
+    image: "imagens/Portfolio.png",
+    link: "https://arthur-soares-ramos.github.io/portfolio_ArthurRamos",
     tags: ["HTML", "CSS", "JavaScript"]
+  },
+  
+  {
+    title: "Currículo em Python",
+    category: "Currículo",
+    description: "Durante o 2º período do curso de Sistemas de Informação, desenvolvi esse currículo automatizado em Python. Onde, ao escrever as informações, gera-se automaticamente o currículo",
+    image: "imagens/Curriculo.png",
+    link: "https://github.com/ArthurSoares08/Curriculo.Python",
+    tags: ["Python"]
   },
 ];
 
 const grid = document.getElementById("projectGrid");
-const selectedProjects = projects.slice(0, 5);
+const selectedProjects = projects.slice(0, 10);
 
 grid.innerHTML = selectedProjects.map((project, index) => {
   const imageMarkup = project.image
@@ -59,7 +55,6 @@ grid.innerHTML = selectedProjects.map((project, index) => {
           <span>Projeto ${String(index + 1).padStart(2, "0")}</span>
           <small>PRÉ-VISUALIZAÇÃO DO SITE</small>
         </div>
-        <span class="project-number">${String(index + 1).padStart(2, "0")} / 05</span>
       </div>
       <div class="project-info">
         <span class="project-type">${project.category}</span>
@@ -73,9 +68,6 @@ grid.innerHTML = selectedProjects.map((project, index) => {
     </article>
   `;
 }).join("");
-
-document.getElementById("projectCount").textContent =
-  String(selectedProjects.length).padStart(2, "0");
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
