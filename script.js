@@ -32,6 +32,14 @@ const projects = [
     link: "https://github.com/ArthurSoares08/Curriculo.Python",
     tags: ["Python"]
   },
+  {
+    title: "Calculadora em Python",
+    category: "Calculadora",
+    description: "Estudando um pouco mais sobre Python, criei essa calculadora inspirada na calculadora do Windons",
+    image: "imagens/Calculadora.png",
+    link: "https://github.com/Arthur-Soares-Ramos/Calculadora",
+    tags: ["Python"]
+  },
 ];
 
 const grid = document.getElementById("projectGrid");
